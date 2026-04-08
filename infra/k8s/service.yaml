@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gracious-euler-3df4a704be-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: gracious-euler-3df4a704be
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
